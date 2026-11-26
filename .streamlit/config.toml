@@ -5,6 +5,10 @@ enableXsrfProtection = true
 enableCORS = true
 fileWatcherType = "none"
 
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
 [browser]
 gatherUsageStats = false
 
@@ -15,3 +19,4 @@ backgroundColor = "#FFFFFF"
 secondaryBackgroundColor = "#F6F3EE"
 textColor = "#1F1F1F"
 font = "sans serif"
+
