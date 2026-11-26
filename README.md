@@ -23,3 +23,5 @@ The real Prototype 1 is preserved in the main FINCH repository as git tag `proto
 ## Deploy (only after the owner approves)
 Streamlit Community Cloud: new app -> this repository -> main file `app/finch_app.py`. Keep the app **unlisted** (no public gallery);
 anyone who has the link can open it. To take it down: delete the app in the Streamlit Cloud dashboard (or make the repository private).
+
+A password-protected variant is kept as git tag `demo-password-v1` (restore with `git checkout demo-password-v1 -- .`). This public version has no login.
